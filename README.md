@@ -10,9 +10,9 @@ Watch your own Plex and search YouTube together in VRChat. Free, for worlds that
 
 ## Download
 
-- [LanternPanels-1.0.2.zip](https://github.com/LiamKelly96/Lantern-Panels/releases/download/v1.0.2/LanternPanels-1.0.2.zip): the Unity package, for world creators
-- [Lantern-1.0.0-Windows.zip](https://github.com/LiamKelly96/Lantern-Panels/releases/download/v1.0.2/Lantern-1.0.0-Windows.zip): the app for Windows
-- [Lantern-1.0.0-Linux.tar.gz](https://github.com/LiamKelly96/Lantern-Panels/releases/download/v1.0.2/Lantern-1.0.0-Linux.tar.gz): the app for Linux
+- [LanternPanels-1.0.2.zip](downloads/LanternPanels-1.0.2.zip): the Unity package, for world creators
+- [Lantern-1.0.0-Windows.zip](downloads/Lantern-1.0.0-Windows.zip): the app for Windows
+- [Lantern-1.0.0-Linux.tar.gz](downloads/Lantern-1.0.0-Linux.tar.gz): the app for Linux
 
 Also on [Booth](https://amnesiac.booth.pm/items/9488897).
 

@@ -1,2 +1,4 @@
 * text=auto
 *.jpg binary
+*.zip binary
+*.gz binary
