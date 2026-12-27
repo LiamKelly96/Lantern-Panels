@@ -35,6 +35,11 @@ For public instances you also have to allow three sites for your world. The [ful
 
 `unity/` holds the source for both panels. The app's own source code isn't here yet, only the finished programs.
 
+## Contributors
+
+- [LiamKelly96](https://github.com/LiamKelly96) (_Amnesiac): owner, design and testing
+- [Claude](https://github.com/claude), Anthropic's AI: code and documentation
+
 ## Licence
 
 [MIT](LICENSE). Lantern isn't made, endorsed or sponsored by Plex, YouTube, Google, VRChat or ArchiTechVR. Video shown in the pictures: "Spring" by Blender Foundation, CC BY 4.0.
